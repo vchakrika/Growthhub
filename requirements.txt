@@ -1,0 +1,10 @@
+streamlit
+plotly
+pandas
+numpy
+scikit-learn
+fastapi
+uvicorn
+httpx
+pydantic
+reportlab
